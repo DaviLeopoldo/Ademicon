@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Credentials — never commit
+.env
+
+# Raw investigation output (may contain cookies/tokens/session data)
+data/raw/
+data/*.har
+
+# SQLite database (personal financial data)
+data/*.db
+data/*.sqlite3
+
+# OS
+.DS_Store

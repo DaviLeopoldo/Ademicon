@@ -1,0 +1,6 @@
+# Etapa 1 — investigação do portal
+playwright>=1.45
+
+# Próximas etapas (coleta, armazenamento, análise, dashboard) vão somar:
+# python-dotenv, requests, pandas, streamlit — adicionados conforme
+# formos confirmando o approach real do portal.
